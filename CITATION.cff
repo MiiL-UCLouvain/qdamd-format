@@ -1,40 +1,39 @@
 cff-version: 1.2.0
-message: "Si vous utilisez le format qda.md, merci de citer sa spécification comme indiqué ci-dessous."
-title: "Spécification du format qda.md (version 1)"
-version: "1 (brouillon 0.2)"
+message: "If you use the qda.md format, please cite its specification as below."
+title: "Specification of the qda.md format (version 1)"
+version: "1 (draft 0.2)"
 date-released: "2026-11-26"
+license: EUPL-1.2
 authors:
   - family-names: "Lits"
     given-names: "Grégoire"
     affiliation: "UCLouvain, Institut Langage et Communication, Media Innovation and Intelligibility Lab (MiiL)"
 abstract: >-
-  Spécification d'un format de fichier ouvert, en Markdown, pour les projets
-  de codage qualitatif : textes, arbre de codes, codages, mémos, décisions de
-  consensus et journal du cadre de codage. Un projet tient dans un seul
-  fichier .qda.md ou dans un dossier (un fichier arbre.md et un fichier par
-  document), lisible par un humain, éditable dans Obsidian et traitable par
-  un programme.
+  Specification of an open, plain-text Markdown file format for qualitative
+  coding projects: texts, code tree, codings, memos, consensus decisions and
+  the history of the coding frame. A project is stored either in a single
+  .qda.md file or in a folder (an arbre.md file and one file per document).
+  It is readable by people, editable in Obsidian and parsable by software.
 keywords:
-  - analyse qualitative
+  - qualitative analysis
   - CAQDAS
-  - codage
-  - format de fichier
+  - coding
+  - file format
   - Markdown
-  - interopérabilité
-  - archivage
-  - science ouverte
-# À compléter après le dépôt sur Zenodo :
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-# license: "CC-BY-4.0"
+  - interoperability
+  - archiving
+  - open science
+# To complete after the first Zenodo release:
+# doi: "10.5281/zenodo.XXXXXXX"
+# repository-code: "https://github.com/<organisation>/qdamd-format"
 references:
   - type: report
-    title: "qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées"
+    title: "qda.md: An open, readable and durable format for coded qualitative data"
     authors:
       - family-names: "Lits"
         given-names: "Grégoire"
     year: 2026
     institution:
       name: "UCLouvain, Media Innovation and Intelligibility Lab"
-    notes: "Document de travail, version 1."
+    notes: "Working paper, version 1. Available in French and English."
+    license: CC-BY-4.0
