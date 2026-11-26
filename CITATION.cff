@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Si vous utilisez le format qda.md, merci de citer sa spécification comme indiqué ci-dessous."
+title: "Spécification du format qda.md (version 1)"
+version: "1 (brouillon 0.2)"
+date-released: "2026-11-26"
+authors:
+  - family-names: "Lits"
+    given-names: "Grégoire"
+    affiliation: "UCLouvain, Institut Langage et Communication, Media Innovation and Intelligibility Lab (MiiL)"
+abstract: >-
+  Spécification d'un format de fichier ouvert, en Markdown, pour les projets
+  de codage qualitatif : textes, arbre de codes, codages, mémos, décisions de
+  consensus et journal du cadre de codage. Un projet tient dans un seul
+  fichier .qda.md ou dans un dossier (un fichier arbre.md et un fichier par
+  document), lisible par un humain, éditable dans Obsidian et traitable par
+  un programme.
+keywords:
+  - analyse qualitative
+  - CAQDAS
+  - codage
+  - format de fichier
+  - Markdown
+  - interopérabilité
+  - archivage
+  - science ouverte
+# À compléter après le dépôt sur Zenodo :
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+# license: "CC-BY-4.0"
+references:
+  - type: report
+    title: "qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées"
+    authors:
+      - family-names: "Lits"
+        given-names: "Grégoire"
+    year: 2026
+    institution:
+      name: "UCLouvain, Media Innovation and Intelligibility Lab"
+    notes: "Document de travail, version 1."
