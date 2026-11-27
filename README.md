@@ -1,6 +1,6 @@
-# qda.md — an open format for coded qualitative data
+# .qda.md — an open format for coded qualitative data
 
-**qda.md** is a plain-text Markdown format for qualitative coding projects: texts, code tree, codings, memos, consensus decisions and the history of the coding frame. The same file is readable by people in any text editor, editable in [Obsidian](https://obsidian.md), and parsable by software without ambiguity.
+**.qda.md** is a plain-text Markdown format for qualitative coding projects: texts, code tree, codings, memos, consensus decisions and the history of the coding frame. The same file is readable by people in any text editor, editable in [Obsidian](https://obsidian.md), and parsable by software without ambiguity.
 
 - **No black box**: every coding is a readable line, signed by its coder and anchored to an exact quotation.
 - **Durable**: UTF-8 text, self-describing, independent of any software.
