@@ -12,7 +12,20 @@ Il suit la *Spécification du format qda.md* (version 1, brouillon 0.2, 26 novem
 ## Installation
 
 1. **Python 3** : sous Windows et macOS, installez-le depuis <https://www.python.org/downloads/>. Sous Windows, cochez « Add python.exe to PATH » au début de l'installation. Sous Linux, Python 3 est presque toujours déjà là.
-2. **Le convertisseur** : téléchargez le dépôt (bouton *Code › Download ZIP* sur GitHub) et gardez le dossier `tools/qdamd-refi/`. Les quatre fichiers utiles sont `qdamd_refi.py` (le programme) et les trois lanceurs `qdamd-refi.bat`, `qdamd-refi.command` et `qdamd-refi.sh`.
+2. **Le convertisseur** : GitHub ne permet pas de télécharger un seul dossier ; on télécharge tout le dépôt, puis on garde ce dont on a besoin.
+   - Sur la page <https://github.com/MiiL-UCLouvain/qdamd-format>, cliquez sur le bouton vert **Code**, puis sur **Download ZIP**.
+   - Décompressez le fichier téléchargé, puis ouvrez le dossier `tools`, puis `qdamd-refi`.
+   - Vous pouvez copier ce dossier `qdamd-refi` où vous voulez (Bureau, Documents…) et supprimer le reste.
+
+   Dans ce dossier, seuls deux fichiers servent à votre système : le programme `qdamd_refi.py`, qu'il ne faut pas ouvrir vous-même, et **le lanceur de votre système**, sur lequel vous cliquez :
+
+   | Système | Lanceur |
+   |---|---|
+   | Windows | `qdamd-refi.bat` |
+   | macOS | `qdamd-refi.command` |
+   | Linux | `qdamd-refi.sh` |
+
+   Gardez le lanceur et `qdamd_refi.py` dans le même dossier : le lanceur va chercher le programme à côté de lui.
 
 ## Utilisation
 
