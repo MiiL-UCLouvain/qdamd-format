@@ -1,0 +1,6 @@
+# Fins de ligne des lanceurs, quel que soit le système qui fait le commit
+*.bat     text eol=crlf
+*.sh      text eol=lf
+*.command text eol=lf
+*.py      text eol=lf
+*.md      text eol=lf

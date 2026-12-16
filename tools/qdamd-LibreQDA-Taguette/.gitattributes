@@ -1,0 +1,7 @@
+# Fins de ligne fixées par type de fichier : un commit fait sous Windows
+# ne doit pas casser les lanceurs macOS et Linux.
+*.bat      text eol=crlf
+*.command  text eol=lf
+*.sh       text eol=lf
+*.py       text eol=lf
+*.md       text eol=lf
